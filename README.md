@@ -7,17 +7,17 @@
 make.fun entry for **The 3-Ingredient Home Recipe That Tastes Expensive**
 (`u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f`).
 
-`main.py` writes one 3-ingredient recipe line — 157 of 160 characters — to
+`main.py` writes one 3-ingredient recipe line — 151 of 160 characters — to
 `/output/entry.txt`:
 
-> Eggs, sourdough, brown butter: fry the bread in foaming brown butter till crisp, top with a jammy 6-minute egg and flaky salt. Breakfast like a Paris bistro.
+> Chicken thighs, honey, soy: sear skin-down till shattering, glaze with honey and soy on low heat till sticky and lacquered. A $28 izakaya plate for $3.
 
-Why it fits the brief: three ordinary ingredients anyone can buy, named up
-front; the elevating trick is exact and cookable (foaming brown butter, a
-jammy 6-minute egg, flaky salt — each a real technique, not a vague claim);
-and the result is framed as fine dining ("Breakfast like a Paris bistro")
-rather than a plain home dish. The line reads like something you want to
-cook tonight, not a list of ingredients.
+Why it fits the brief: exactly three ingredients, named up front; the
+elevating trick is exact and cookable (skin-down sear till shattering,
+honey-soy glaze on low heat so it lacquers instead of burning); and the
+result is framed as fine dining against its cost ("A $28 izakaya plate for
+$3"), which sells "tastes expensive" directly. The line reads like something
+you want to cook tonight, not a list of ingredients.
 
 ## Run it
 
