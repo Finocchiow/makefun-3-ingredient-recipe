@@ -1,6 +1,6 @@
 """The 3-Ingredient Home Recipe That Tastes Expensive — make.fun entry.
 
-Writes one 3-ingredient recipe line (157 of 160 characters, single line,
+Writes one 3-ingredient recipe line (151 of 160 characters, single line,
 no trailing newline) to /output/entry.txt, falling back to a local output/
 folder when /output is absent.
 """
@@ -8,9 +8,9 @@ folder when /output is absent.
 import os
 
 LINE = (
-    "Eggs, sourdough, brown butter: fry the bread in foaming brown "
-    "butter till crisp, top with a jammy 6-minute egg and flaky salt. "
-    "Breakfast like a Paris bistro."
+    "Chicken thighs, honey, soy: sear skin-down till shattering, glaze "
+    "with honey and soy on low heat till sticky and lacquered. A $28 "
+    "izakaya plate for $3."
 )
 
 
